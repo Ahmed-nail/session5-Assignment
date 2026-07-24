@@ -10,12 +10,12 @@
     background-position: center center;
     display: flex;  
     justify-content: center;
-    align-items: center; 
+    align-items: center;
 }
 nav{
     background-color: white;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     position: fixed;
     left: 0;
     right: 0;
@@ -23,22 +23,35 @@ nav{
     z-index: 555;
 }
 .nav-logo img{
-    width: 40%;
+    width: 50%;
+    margin-left: 48px;
 }
 .nav-list{
     display: flex;
     flex-direction: row;
-    justify-content: space-evenly;
+    justify-content: space-around;
     list-style-type: none;
-    padding-top: 4px;
+    padding-top: 10px;
+}
+.nav-a{
+    color: #595959;
+    text-decoration: none;
 }
 a{
     color: #595959;
     text-decoration: none;
-    border-top: 4px solid #8e7754;
+}
+.nav-a:hover{
+    color: #8e7754;
+    border-top: 1.5px solid #8e7754;
 }
 .nav-item{
-    width: 40%;
+    width: 38%;
+    padding: 15PX 48PX 15px 0;
+    
+}
+.nav-one{
+    border-top: 1.5px solid #8e7754;
 }
 .hero-p-one{
     color: rgba(255,255,255, .92);
@@ -56,7 +69,7 @@ a{
 .head-con h1{
     color: white;
     font-family: "Alegreya", serif;
-    font-size: 80px;
+    font-size: 3.5rem;
     margin-bottom: 18px;
     line-height: 1.2em;
     font-weight: 400;
@@ -72,6 +85,7 @@ a{
     width: 100px;
     height: 50px;
     color: white;
+    transition: 150ms 2ms ease-in;
 }
 .btn1{
     background-color: #8e7754;
@@ -104,10 +118,11 @@ a{
     position: fixed;
     right: 0;
     top: 30%;
-    width: 42px;
-    height: 86px;
+    width: 3;
+    height: 12%;
     border-radius: 4px 0 0 4px;
     z-index: 999;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .3);
 }
 .side-logo a{
     border: none;
@@ -129,11 +144,11 @@ a{
     justify-content: center;
     align-items: center;
     list-style-type: none;
-    bottom: 2%;
-    right: 2%;
+    bottom: 12px;
+    right: 12px;
 }
 .about-us{
-    padding: 6% 0;
+    padding: 48px 0;
     width: 85%;
     margin: auto;
 }
@@ -162,7 +177,7 @@ a{
 .about-txt p{
     font-family: "Alegreya Sans", sans-serif;
     line-height: 1.86em;
-    font-size: 17px;
+    font-size: 1.1rem;
     font-weight: 400;
     color: #686857;
     padding: 0 0 4px;
@@ -194,7 +209,7 @@ a{
     display: flex;
     align-items: center;
     justify-content: space-around;
-    padding: 6% 0%;
+    padding: 48px 0;
     width: 90%;
     margin: auto;
 }
@@ -207,16 +222,13 @@ a{
     font-weight: 400;
     margin-bottom: 25px;
 }
-.p-loc{
+.loc-txt p{
     font-family: "Alegreya Sans", sans-serif;
     line-height: 1.86em;
     font-size: 17px;
     font-weight: 400;
     color: #686857;
-    padding: 0 0 4px;
-}
-.loc-p-four{
-    margin-top: 13px;
+    padding: 0 0 16px;
 }
 .loc-img{
     width: 48%;
@@ -225,7 +237,7 @@ a{
     width: 90%;
 }
 .our-baking{
-    padding: 6% 0;
+    padding: 48px 0;
 }
 .bake-head{
     text-align: center;
@@ -249,7 +261,7 @@ a{
     justify-content: space-between;
     align-items: center;
     text-align: center;
-    padding-top:5%;
+    padding-top:25px;
     width: 80%;
     margin: auto;
 }
@@ -277,22 +289,22 @@ a{
 }
 .bake-con h3{
     font-family: "Alegreya", serif;
-    font-size: 22px;
+    font-size: 1.6rem;
     color: #303030;
     line-height: 1.38em;
     font-weight: 400;
-    margin: 6%;
+    padding: 48px;
 }
 .bake-con p{
     line-height: 1.86em;
-    font-size: 17px;
+    font-size: 1.1rem;
     font-family: "Alegreya Sans", sans-serif;
     color: #686857;
     font-weight: 400;
 }
 .contact{
     background-color: #f8f8f8;
-    padding: 6% 0;
+    padding: 48px 0;
 }
 .contact-con{
     display: flex;
@@ -313,13 +325,15 @@ a{
 .contact-txt p{
     line-height: 1.86em;
     font-family: "Alegreya Sans",sans-serif;
-    font-size: 17px;
+    font-size: 1.1rem;
     font-weight: 400;
-    color: #0c0c0c;
+    color: #303030;
     font-weight: 300;
+    width: 63%;
 }
 .details{
-    margin: 5% 0 4%;
+    font-size: 1.1rem;
+    margin: 45px 0 40px;
 }
 .con-feature{
     display: flex;
@@ -339,16 +353,19 @@ a{
     background-color: #8e7754;
     color: white;
 }
+.contact-loc{
+    width:45%;
+}
 iframe{
-    width: 600px;
-    height: 500px;
+    width: 100%;
 }
 .footer-part-one{
     background-color: #403d38;
-    padding: 5%;
+    padding: 48px;
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
+    
 }
 .footer-one h4{
     color: white;
@@ -360,7 +377,7 @@ iframe{
 }
 .footer-one{
     color: #969696;
-    font-size: 16px;
+    font-size: 1rem;
     font-family: "Alegreya Sans",sans-serif;
     line-height: 1.86em;
     font-weight: 400;
@@ -431,7 +448,7 @@ iframe{
     background-color: #1b1b1b;
     color: #797979;
     text-align: center;
-    padding : 4% 0;
+    padding : 30px 0;
 }
 .footer-part-two ul{
     display: flex;
@@ -443,23 +460,141 @@ iframe{
     
 }
 .ftwo-img{
-    margin-bottom: 2%;
+    margin-bottom: 20px;
 }
 .ftwo-txt p{
-    margin-bottom: 2%;
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #777;
+    line-height: 1.86em;
+    font-family: "Alegreya Sans",sans-serif;
+    font-weight: 400;
 }
-.ftwo-txt a{
-    border: none;
-}
-.ftwo-txt li{
+.ftwo-txt li a{
      display: flex;
     width: 40px;
     height: 40px;
     border-radius: 50%;
     justify-content: center;
     align-items: center;
-    color: #6868681e;
+    color: #f1efef1e;
     background-color: #303030;
     text-align: center;
     margin-right: 10px;
+    text-decoration: none;
+    font-size: 22px;
+    transition: 150ms 2ms ease-in;
+}
+.face a:hover{
+    background-color: #1877f2;
+    color: white;
+}
+.google a:hover{
+    background-color: red;   
+    color: white;
+}
+.linked a:hover{
+    background-color:#0070b5;
+    color: white;
+}
+.twitter a:hover{
+    background-color: #1d9bf0;
+    color: white;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .about-us{
+        width: 95%;
+        margin: auto;
+    }
+    .about{
+        flex-direction: column;
+    }
+    .about-img{
+        width: 90%;
+        margin: auto;
+        text-align: center;
+    }
+    .about-txt{
+        width: 90%;
+    }
+    .about-txt h2{
+        padding-top: 30px;
+    }
+    .loc{
+        flex-direction: column;
+    }
+    .loc-txt{
+        width: 95%;
+    }
+    .loc-txt{
+        text-align: left;
+    }
+    .loc-img{
+        width: 100%;
+        margin: auto;
+        text-align: center;
+    }
+    .bake-con{
+        flex-direction: column;
+    }
+    .type-one{
+        width :90%;
+    }
+    .type-one h3{
+        padding: 16px;
+    }
+    .type-one p{
+        padding-bottom: 25px;
+    }
+    .type-two{
+        width :90%;
+    }
+    .type-two h3{
+        padding: 16px;
+    }
+    .type-two p{
+        padding-bottom: 25px;
+    }
+    .type-three{
+        width :90%;
+    }
+    .type-three h3{
+        padding: 16px;
+    }
+    .type-three p{
+        padding-bottom: 25px;
+    }
+    .contact-con{
+        flex-direction: column;
+        width: 95%;
+    }
+    .contact-loc{
+        width: 90%;
+        margin: auto;
+        text-align: center;
+    }
+    .footer-part-one{
+        flex-direction: column;
+    }
+    .footer-one{
+        width:100%;
+        text-align: left;
+    }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 991px) {
+
+}
+
+/* Laptop */
+@media (min-width: 992px) and (max-width: 1199px) {
+
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+
 }
