@@ -5,7 +5,7 @@
 }
 .hero{
     height: 100vh;
-    background-image:url(assets/drew-coffman-1872.jpg);
+    background-image: url(../assets/drew-coffman-1872.jpg);
     background-size: cover;
     background-position: center center;
     display: flex;  
@@ -365,7 +365,6 @@ iframe{
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
-    
 }
 .footer-one h4{
     color: white;
@@ -426,7 +425,7 @@ iframe{
     width: 22%;
 }
 .numbers{
-    background-image: url(assets/contact-details-map.png);
+    background-image: url(../assets/contact-details-map.png);
     background-repeat: no-repeat;
     background-size: 75%;
     background-position: center center;
@@ -504,6 +503,19 @@ iframe{
 
 /* Mobile */
 @media (max-width: 767px) {
+    nav{
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .nav-logo{
+        padding-left: 48px;
+    }
+    .nav-item{
+        flex-direction: row;
+        width: 100%;
+        padding-left: 48px;
+    }
     .about-us{
         width: 95%;
         margin: auto;
@@ -586,12 +598,64 @@ iframe{
 
 /* Tablet */
 @media (min-width: 768px) and (max-width: 991px) {
-
+    nav{
+    }
+    .nav-logo{
+        padding-top: 10px;
+    }
+    .nav-item{
+        width: 100%;
+    }
+    .bake-con{
+        width: 100%;
+        flex-direction: column;
+    }
+    .type-one{
+        width: 60%;
+    }
+    .type-one h3{
+        padding: 16px;
+    }
+    .type-one p{
+        padding-bottom: 25px;
+    }
+    .type-two{
+        width: 60%;
+    }
+     .type-two h3{
+        padding: 16px;
+    }
+    .type-two p{
+        padding-bottom: 25px;
+    }
+    .type-three{
+        width: 60%;
+    }
+     .type-three h3{
+        padding: 16px;
+    }
+    .type-three p{
+        padding-bottom: 25px;
+    }
+    .footer-part-one{
+        flex-wrap: wrap;
+        gap: 40px 30px ;
+        padding: 50px 40px;
+    }
+    .about-bakery,
+    .special,
+    .openning,
+    .our-numbers{
+        width: calc(50% - 15px);
+    }
 }
 
 /* Laptop */
 @media (min-width: 992px) and (max-width: 1199px) {
-
+     .nav-item{
+        width: 55%;
+        margin: auto;
+    }
 }
 
 /* Desktop */
