@@ -5,7 +5,7 @@
 }
 .hero{
     height: 100vh;
-    background-image: url(../assets/drew-coffman-1872.jpg);
+    background-image: url(assets/drew-coffman-1872.jpg);
     background-size: cover;
     background-position: center center;
     display: flex;  
@@ -425,7 +425,7 @@ iframe{
     width: 22%;
 }
 .numbers{
-    background-image: url(../assets/contact-details-map.png);
+    background-image: url(assets/contact-details-map.png);
     background-repeat: no-repeat;
     background-size: 75%;
     background-position: center center;
